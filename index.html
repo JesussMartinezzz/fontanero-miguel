@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fontanería Miguel – Torrelavega, Cantabria | Urgencias 24h</title>
+  <meta name="description" content="Fontanería Miguel en Torrelavega, Cantabria. Urgencias 24 horas, calefacción, climatización, instalaciones y reparaciones. Profesionalidad, limpieza y garantía." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red:      #CC0000;
+      --red-dark: #a80000;
+      --red-light:#ff1a1a;
+      --gray-900: #1a1a1a;
+      --gray-800: #2d2d2d;
+      --gray-700: #444;
+      --gray-400: #999;
+      --gray-100: #f5f5f5;
+      --white:    #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--gray-900);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    /* ── STICKY CALL BAR ─────────────────────────────── */
+    .call-bar {
+      background: var(--red);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 20px;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: .03em;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .call-bar span { font-size: .9rem; font-weight: 500; }
+    .call-bar a {
+      color: var(--white);
+      text-decoration: none;
+      background: rgba(255,255,255,.18);
+      border: 2px solid rgba(255,255,255,.7);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      transition: background .2s;
+      white-space: nowrap;
+    }
+    .call-bar a:hover { background: rgba(255,255,255,.3); }
+
+    /* ── NAVBAR ──────────────────────────────────────── */
+    nav {
+      background: var(--white);
+      border-bottom: 3px solid var(--red);
+      padding: 14px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      background: var(--red);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .logo-icon svg { width: 26px; height: 26px; fill: var(--white); }
+    .logo-text strong { display: block; font-size: 1.3rem; font-weight: 900; color: var(--gray-900); line-height: 1.1; }
+    .logo-text span { font-size: .78rem; color: var(--red); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+
+    .nav-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--gray-700);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .9rem;
+      padding: 6px 14px;
+      border-radius: 6px;
+      transition: color .2s, background .2s;
+    }
+    .nav-links a:hover { color: var(--red); background: #fff0f0; }
+    .nav-cta {
+      background: var(--red) !important;
+      color: var(--white) !important;
+      border-radius: 50px !important;
+      padding: 8px 20px !important;
+      font-weight: 800 !important;
+    }
+    .nav-cta:hover { background: var(--red-dark) !important; color: var(--white) !important; }
+
+    /* ── HERO ─────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--gray-900) 0%, #2a0000 60%, var(--red-dark) 100%);
+      color: var(--white);
+      padding: 80px 5% 70px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--red);
+      color: var(--white);
+      font-size: .85rem;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(204,0,0,.7); }
+      50%       { box-shadow: 0 0 0 12px rgba(204,0,0,0); }
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 20px rgba(0,0,0,.4);
+    }
+    .hero h1 em { color: var(--red-light); font-style: normal; }
+    .hero p {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: rgba(255,255,255,.85);
+      max-width: 640px;
+      margin: 0 auto 40px;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 60px;
+    }
+    .btn-call {
+      background: var(--red);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1.3rem;
+      font-weight: 900;
+      padding: 18px 40px;
+      border-radius: 50px;
+      border: 3px solid rgba(255,255,255,.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 30px rgba(204,0,0,.6);
+      transition: transform .2s, box-shadow .2s;
+      animation: pulse 2s infinite;
+    }
+    .btn-call:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(204,0,0,.8); }
+    .btn-whatsapp {
+      background: #25D366;
+      color: var(--white);
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 800;
+      padding: 18px 32px;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 30px rgba(37,211,102,.4);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-whatsapp:hover { transform: translateY(-3px); background: #1ebe5d; box-shadow: 0 12px 40px rgba(37,211,102,.6); }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat strong { display: block; font-size: 2.2rem; font-weight: 900; color: var(--red-light); }
+    .stat span { font-size: .85rem; color: rgba(255,255,255,.7); font-weight: 500; }
+
+    /* ── SECTION SHARED ──────────────────────────────── */
+    section { padding: 80px 5%; }
+    .section-label {
+      display: inline-block;
+      font-size: .8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .15em;
+      color: var(--red);
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: clamp(1.7rem, 4vw, 2.5rem);
+      font-weight: 900;
+      color: var(--gray-900);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    h2 em { color: var(--red); font-style: normal; }
+    .section-subtitle {
+      color: var(--gray-700);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin-bottom: 56px;
+    }
+    .text-center { text-align: center; }
+    .text-center .section-subtitle { margin-left: auto; margin-right: auto; }
+
+    /* ── URGENCIA BANNER ─────────────────────────────── */
+    .urgencia-banner {
+      background: var(--red);
+      color: var(--white);
+      padding: 40px 5%;
+      text-align: center;
+    }
+    .urgencia-banner h3 { font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; margin-bottom: 10px; }
+    .urgencia-banner p { font-size: 1rem; opacity: .9; margin-bottom: 24px; }
+    .urgencia-banner .btn-call {
+      font-size: 1.5rem;
+      padding: 20px 50px;
+      border: 3px solid rgba(255,255,255,.6);
+      animation: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,.3);
+    }
+    .urgencia-banner .btn-call:hover { background: var(--red-dark); }
+
+    /* ── SERVICIOS ───────────────────────────────────── */
+    #servicios { background: var(--gray-100); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 20px rgba(0,0,0,.06);
+      border-top: 4px solid transparent;
+      transition: border-color .25s, transform .25s, box-shadow .25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card:hover {
+      border-top-color: var(--red);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.12);
+    }
+    .service-card.urgente {
+      border-top-color: var(--red);
+      background: linear-gradient(135deg, #fff 60%, #fff5f5);
+    }
+    .service-icon {
+      width: 60px; height: 60px;
+      background: #fff0f0;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+    }
+    .service-card.urgente .service-icon { background: var(--red); }
+    .service-icon svg { width: 30px; height: 30px; fill: var(--red); }
+    .service-card.urgente .service-icon svg { fill: var(--white); }
+    .service-card h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 10px; color: var(--gray-900); }
+    .service-card p { font-size: .9rem; color: var(--gray-700); line-height: 1.65; }
+    .badge-urgente {
+      position: absolute; top: 16px; right: 16px;
+      background: var(--red);
+      color: var(--white);
+      font-size: .7rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    /* ── POR QUÉ ELEGIRNOS ──────────────────────────── */
+    #porque { background: var(--white); }
+    .porque-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    @media(max-width: 768px) { .porque-grid { grid-template-columns: 1fr; } }
+    .porque-visual {
+      background: linear-gradient(135deg, var(--gray-900), #3a0000);
+      border-radius: 24px;
+      padding: 48px 40px;
+      color: var(--white);
+      text-align: center;
+    }
+    .porque-visual .big-number { font-size: 5rem; font-weight: 900; color: var(--red-light); line-height: 1; }
+    .porque-visual p { font-size: 1rem; opacity: .8; margin-top: 8px; }
+    .porque-visual hr { border: none; border-top: 1px solid rgba(255,255,255,.15); margin: 24px 0; }
+    .porque-visual .stars { color: #ffc107; font-size: 1.5rem; letter-spacing: 4px; }
+    .reasons-list { display: flex; flex-direction: column; gap: 20px; }
+    .reason-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 20px;
+      border-radius: 12px;
+      background: var(--gray-100);
+      transition: background .2s;
+    }
+    .reason-item:hover { background: #fff0f0; }
+    .reason-num {
+      flex-shrink: 0;
+      width: 44px; height: 44px;
+      background: var(--red);
+      color: var(--white);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+    }
+    .reason-item h4 { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .reason-item p { font-size: .88rem; color: var(--gray-700); }
+
+    /* ── ZONAS ───────────────────────────────────────── */
+    #zonas { background: var(--gray-900); color: var(--white); }
+    #zonas h2 { color: var(--white); }
+    #zonas h2 em { color: var(--red-light); }
+    #zonas .section-subtitle { color: rgba(255,255,255,.7); }
+    .zonas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+    }
+    .zona-item {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .92rem;
+      font-weight: 600;
+      transition: background .2s, border-color .2s;
+    }
+    .zona-item:hover { background: rgba(204,0,0,.25); border-color: var(--red); }
+    .zona-dot {
+      width: 8px; height: 8px;
+      background: var(--red);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .zonas-note {
+      text-align: center;
+      margin-top: 32px;
+      color: rgba(255,255,255,.55);
+      font-size: .9rem;
+    }
+
+    /* ── TESTIMONIOS ─────────────────────────────────── */
+    #testimonios { background: var(--gray-100); }
+    .testimonios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .testimonio-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 2px 16px rgba(0,0,0,.06);
+      position: relative;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .testimonio-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,.1); }
+    .testimonio-card::before {
+      content: '"';
+      position: absolute; top: 16px; right: 20px;
+      font-size: 5rem; color: #f0f0f0; font-family: Georgia, serif; line-height: 1;
+    }
+    .stars-row { color: #ffc107; font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 14px; }
+    .testimonio-card p { font-size: .93rem; color: var(--gray-700); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .testimonio-author { display: flex; align-items: center; gap: 12px; }
+    .author-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--red);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .author-name { font-weight: 700; font-size: .92rem; color: var(--gray-900); }
+    .author-loc { font-size: .8rem; color: var(--gray-400); }
+
+    /* ── PROCESO ─────────────────────────────────────── */
+    #proceso { background: var(--white); }
+    .proceso-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0;
+      position: relative;
+    }
+    .proceso-step {
+      text-align: center;
+      padding: 32px 24px;
+      position: relative;
+    }
+    .proceso-step::after {
+      content: '→';
+      position: absolute; right: -10px; top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.5rem;
+      color: var(--red);
+      font-weight: 900;
+    }
+    .proceso-step:last-child::after { display: none; }
+    .step-num {
+      width: 60px; height: 60px;
+      background: var(--red);
+      color: var(--white);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin: 0 auto 16px;
+      box-shadow: 0 4px 16px rgba(204,0,0,.35);
+    }
+    .proceso-step h4 { font-weight: 800; margin-bottom: 6px; font-size: 1rem; }
+    .proceso-step p { font-size: .85rem; color: var(--gray-700); }
+
+    /* ── CONTACTO ────────────────────────────────────── */
+    #contacto { background: var(--gray-100); }
+    .contacto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 48px;
+      align-items: start;
+    }
+    @media(max-width: 860px) { .contacto-grid { grid-template-columns: 1fr; } }
+    .contacto-info h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 24px; }
+    .info-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 20px;
+      padding: 16px;
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 1px 8px rgba(0,0,0,.05);
+    }
+    .info-icon {
+      width: 44px; height: 44px;
+      background: #fff0f0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .info-icon svg { width: 20px; height: 20px; fill: var(--red); }
+    .info-item strong { display: block; font-weight: 700; margin-bottom: 2px; font-size: .92rem; }
+    .info-item a { color: var(--red); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    .info-item a:hover { text-decoration: underline; }
+    .info-item p { font-size: .88rem; color: var(--gray-700); }
+
+    .cta-cards { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+    .cta-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .cta-card:hover { transform: translateY(-2px); }
+    .cta-card-call { background: var(--red); color: var(--white); box-shadow: 0 4px 20px rgba(204,0,0,.4); }
+    .cta-card-call:hover { background: var(--red-dark); box-shadow: 0 8px 30px rgba(204,0,0,.5); }
+    .cta-card-wa { background: #25D366; color: var(--white); box-shadow: 0 4px 20px rgba(37,211,102,.3); }
+    .cta-card-wa:hover { background: #1ebe5d; }
+    .cta-card svg { width: 26px; height: 26px; fill: var(--white); flex-shrink: 0; }
+    .cta-card span { font-size: .8rem; font-weight: 400; display: block; opacity: .85; }
+
+    /* Form */
+    .presupuesto-form {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 4px 30px rgba(0,0,0,.08);
+    }
+    .presupuesto-form h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 24px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media(max-width: 540px) { .form-grid { grid-template-columns: 1fr; } }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    label { font-size: .85rem; font-weight: 600; color: var(--gray-800); }
+    input, select, textarea {
+      border: 2px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: .95rem;
+      font-family: inherit;
+      color: var(--gray-900);
+      transition: border-color .2s;
+      outline: none;
+      width: 100%;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--red); }
+    textarea { resize: vertical; min-height: 110px; }
+    .btn-submit {
+      background: var(--red);
+      color: var(--white);
+      border: none;
+      border-radius: 50px;
+      padding: 16px 40px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 8px;
+      transition: background .2s, transform .2s;
+      font-family: inherit;
+    }
+    .btn-submit:hover { background: var(--red-dark); transform: translateY(-2px); }
+    .form-note { font-size: .8rem; color: var(--gray-400); text-align: center; margin-top: 10px; }
+
+    /* Success message */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 32px;
+    }
+    .form-success .check-icon {
+      width: 64px; height: 64px;
+      background: #e8f5e9;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 16px;
+    }
+    .form-success h4 { font-size: 1.2rem; font-weight: 800; color: var(--gray-900); margin-bottom: 8px; }
+    .form-success p { color: var(--gray-700); font-size: .95rem; }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: var(--gray-900);
+      color: rgba(255,255,255,.75);
+      padding: 60px 5% 30px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+    }
+    @media(max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 32px; } }
+    .footer-brand .logo { margin-bottom: 16px; display: inline-flex; }
+    .footer-brand .logo-text strong { color: var(--white); }
+    .footer-brand p { font-size: .88rem; line-height: 1.7; margin-bottom: 20px; }
+    .footer-call-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--red);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      padding: 12px 28px;
+      border-radius: 50px;
+      transition: background .2s;
+    }
+    .footer-call-btn:hover { background: var(--red-dark); }
+    .footer-col h4 { color: var(--white); font-weight: 800; margin-bottom: 16px; font-size: .95rem; text-transform: uppercase; letter-spacing: .06em; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-col ul li a { color: rgba(255,255,255,.65); text-decoration: none; font-size: .88rem; transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--red-light); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: .82rem;
+    }
+    .footer-bottom a { color: var(--red-light); text-decoration: none; }
+
+    /* ── FLOATING CTA ────────────────────────────────── */
+    .floating-cta {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 999;
+    }
+    .float-btn {
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,.3);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .float-btn:hover { transform: scale(1.1); }
+    .float-btn svg { width: 26px; height: 26px; fill: var(--white); }
+    .float-call { background: var(--red); box-shadow: 0 4px 20px rgba(204,0,0,.5); animation: pulse 2s infinite; }
+    .float-wa { background: #25D366; box-shadow: 0 4px 20px rgba(37,211,102,.4); }
+    .float-label {
+      position: absolute;
+      right: 66px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--gray-900);
+      color: var(--white);
+      font-size: .75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s;
+    }
+    .float-btn:hover .float-label { opacity: 1; }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media(max-width: 640px) {
+      .nav-links { display: none; }
+      .hero-stats { gap: 28px; }
+      .stat strong { font-size: 1.7rem; }
+      .proceso-step::after { display: none; }
+      .proceso-steps { grid-template-columns: 1fr 1fr; }
+      section { padding: 56px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══ STICKY CALL BAR ═══════════════════════════════ -->
+<div class="call-bar">
+  <span>🚨 URGENCIAS 24 HORAS · 365 DÍAS AL AÑO</span>
+  <a href="tel:+34600000000">📞 600 000 000</a>
+  <a href="https://wa.me/34600000000" style="background:rgba(37,211,102,.3); border-color:#25D366;">💬 WhatsApp</a>
+</div>
+
+<!-- ══ NAVBAR ════════════════════════════════════════ -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5zM17 2.25l-3 1.5v1.5l3-1.5V2.25zm0 3l-3 1.5v1.5l3-1.5V5.25z"/>
+        <path d="M2 12h3v8H2v-8zm17 0h3v8h-3v-8zM7 14h10v6H7v-6z" opacity=".6"/>
+        <path d="M8.5 8.5 Q10 6 12 6 Q14 6 15.5 8.5" stroke="white" stroke-width="1.2" fill="none"/>
+        <circle cx="12" cy="9" r="2"/>
+        <rect x="10" y="14" width="4" height="7" rx="1"/>
+        <rect x="6" y="16" width="12" height="2" rx="1" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <strong>Fontanería Miguel</strong>
+      <span>Torrelavega · Cantabria</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#porque">Por qué elegirnos</a>
+    <a href="#zonas">Zonas</a>
+    <a href="#testimonios">Opiniones</a>
+    <a href="#contacto" class="nav-cta">Solicitar presupuesto</a>
+  </div>
+</nav>
+
+<!-- ══ HERO ══════════════════════════════════════════ -->
+<section class="hero" id="inicio">
+  <div class="hero-badge">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    Urgencias disponibles ahora mismo
+  </div>
+  <h1>Tu fontanero de confianza<br/><em>en Torrelavega</em></h1>
+  <p>Urgencias 24 horas, calefacción, climatización, instalaciones y reparaciones. Profesionalidad, limpieza y trabajo garantizado en toda Cantabria.</p>
+  <div class="hero-btns">
+    <a href="tel:+34600000000" class="btn-call">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      LLAMAR AHORA · 600 000 000
+    </a>
+    <a href="https://wa.me/34600000000" class="btn-whatsapp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><strong>24h</strong><span>Urgencias siempre</span></div>
+    <div class="stat"><strong>+15</strong><span>Años de experiencia</span></div>
+    <div class="stat"><strong>100%</strong><span>Clientes satisfechos</span></div>
+    <div class="stat"><strong>+500</strong><span>Trabajos realizados</span></div>
+  </div>
+</section>
+
+<!-- ══ URGENCIA BANNER ═══════════════════════════════ -->
+<div class="urgencia-banner">
+  <h3>¿Avería urgente en casa ahora mismo?</h3>
+  <p>Fuga de agua, calefacción sin funcionar, inundación… Estamos disponibles las 24 horas, los 365 días del año. No esperes más.</p>
+  <a href="tel:+34600000000" class="btn-call" style="animation:none; display:inline-flex; align-items:center; gap:10px; color:white; text-decoration:none;">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+    LLAMAR URGENCIAS: 600 000 000
+  </a>
+</div>
+
+<!-- ══ SERVICIOS ═════════════════════════════════════ -->
+<section id="servicios">
+  <div class="text-center">
+    <span class="section-label">Nuestros servicios</span>
+    <h2>Todo lo que necesitas en <em>fontanería</em></h2>
+    <p class="section-subtitle">Desde urgencias hasta grandes instalaciones, resolvemos cualquier problema con la máxima profesionalidad.</p>
+  </div>
+  <div class="services-grid">
+
+    <div class="service-card urgente">
+      <div class="badge-urgente">24H</div>
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+      </div>
+      <h3>Urgencias 24 Horas</h3>
+      <p>Disponibles cualquier hora del día o de la noche, todos los días del año. Fugas, inundaciones, roturas, calefacción sin funcionar… actuamos de inmediato.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 19.93A2 2 0 005.6 22.7c2.18-4 5.23-8.26 13.1-9.97A4 4 0 0017 8zm-5-6a7 7 0 00-7 7c0 1.99.83 3.79 2.17 5.09C8.91 9.52 12.5 7.5 17.03 7.18A7 7 0 0012 2z"/></svg>
+      </div>
+      <h3>Fontanería General</h3>
+      <p>Reparación de tuberías, grifos, sanitarios, sifones, cisternillas, llaves de paso y todo tipo de averías del hogar o negocio. Trabajo limpio y rápido.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+      </div>
+      <h3>Calefacción</h3>
+      <p>Instalación, mantenimiento y reparación de calderas, radiadores, suelo radiante y sistemas de calefacción central. Homologados para cualquier marca.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M22 11h-4.17l3.24-3.24-1.41-1.42L15 11h-2V9l4.66-4.66-1.42-1.41L13 6.17V2h-2v4.17L7.76 2.93 6.34 4.34 11 9v2H9L4.34 6.34 2.93 7.76 6.17 11H2v2h4.17l-3.24 3.24 1.41 1.42L9 13h2v2l-4.66 4.66 1.42 1.41L11 17.83V22h2v-4.17l3.24 3.24 1.42-1.41L13 15v-2h2l4.66 4.66 1.41-1.42L17.83 13H22z"/></svg>
+      </div>
+      <h3>Climatización</h3>
+      <p>Instalación y mantenimiento de aires acondicionados, sistemas de ventilación y climatización para hogares, oficinas y locales comerciales.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+      </div>
+      <h3>Instalaciones Nuevas</h3>
+      <p>Proyectos completos de fontanería para obra nueva, reformas integrales de baños y cocinas, instalación de sistemas hidráulicos desde cero.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+      </div>
+      <h3>Reparaciones</h3>
+      <p>Localización y reparación de fugas ocultas, detección de humedades, reparación de tuberías con mínimas obras. Dejamos todo como nuevo.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ POR QUÉ ELEGIRNOS ═════════════════════════════ -->
+<section id="porque">
+  <div class="porque-grid">
+    <div>
+      <span class="section-label">Por qué elegirnos</span>
+      <h2>El fontanero que trata tu casa<br/><em>como si fuera la suya</em></h2>
+      <p class="section-subtitle" style="margin-bottom:32px;">Más de 15 años ofreciendo un servicio que va más allá de simplemente arreglar averías.</p>
+      <div class="reasons-list">
+        <div class="reason-item">
+          <div class="reason-num">1</div>
+          <div>
+            <h4>Máxima profesionalidad</h4>
+            <p>Técnico certificado con formación continua. Trabajamos con los mejores materiales y herramientas para garantizar resultados duraderos.</p>
+          </div>
+        </div>
+        <div class="reason-item">
+          <div class="reason-num">2</div>
+          <div>
+            <h4>Trabajo extremadamente limpio</h4>
+            <p>Protegemos tu hogar antes de empezar. Recogemos y limpiamos todo al terminar. Tu casa queda impecable, no solo la avería reparada.</p>
+          </div>
+        </div>
+        <div class="reason-item">
+          <div class="reason-num">3</div>
+          <div>
+            <h4>Atención al detalle</h4>
+            <p>No hacemos parches. Diagnosticamos la causa raíz del problema y aplicamos soluciones definitivas con atención milimétrica a los acabados.</p>
+          </div>
+        </div>
+        <div class="reason-item">
+          <div class="reason-num">4</div>
+          <div>
+            <h4>Presupuesto sin sorpresas</h4>
+            <p>Precio cerrado antes de empezar. Sin letra pequeña, sin costes ocultos. Lo que se presupuesta es lo que se paga.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="porque-visual">
+      <div class="big-number">15+</div>
+      <p>Años de experiencia en Cantabria</p>
+      <hr/>
+      <div class="stars">★★★★★</div>
+      <p style="margin-top:8px; font-size:1.1rem; font-weight:700;">Valoración media de clientes</p>
+      <hr/>
+      <p style="font-size:2rem; font-weight:900; color:#ffc107;">+500</p>
+      <p>Trabajos completados con éxito</p>
+      <hr/>
+      <p style="font-size:1.5rem; font-weight:900; color:var(--red-light);">Garantía</p>
+      <p style="font-size:.9rem; opacity:.8;">en todos nuestros trabajos</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESO ════════════════════════════════════════ -->
+<section id="proceso" style="background:var(--gray-100);">
+  <div class="text-center">
+    <span class="section-label">Cómo trabajamos</span>
+    <h2>Tu avería resuelta en <em>4 pasos</em></h2>
+    <p class="section-subtitle">Desde que nos llamas hasta que terminamos, todo el proceso es claro, rápido y sin sorpresas.</p>
+  </div>
+  <div class="proceso-steps">
+    <div class="proceso-step">
+      <div class="step-num">1</div>
+      <h4>Llamas o escribes</h4>
+      <p>Contáctanos por teléfono o WhatsApp y cuéntanos el problema.</p>
+    </div>
+    <div class="proceso-step">
+      <div class="step-num">2</div>
+      <h4>Diagnóstico</h4>
+      <p>Acudimos rápido, evaluamos la avería y te damos presupuesto cerrado.</p>
+    </div>
+    <div class="proceso-step">
+      <div class="step-num">3</div>
+      <h4>Reparación</h4>
+      <p>Trabajamos con precisión, limpieza y los mejores materiales.</p>
+    </div>
+    <div class="proceso-step">
+      <div class="step-num">4</div>
+      <h4>Revisión final</h4>
+      <p>Comprobamos que todo funciona a la perfección antes de irnos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ZONAS ══════════════════════════════════════════ -->
+<section id="zonas">
+  <div class="text-center">
+    <span class="section-label" style="color:var(--red-light);">Cobertura</span>
+    <h2>Trabajamos en toda <em>Cantabria</em></h2>
+    <p class="section-subtitle">Desde Torrelavega cubrimos toda la región. Si tu localidad no aparece, llámanos y lo gestionamos.</p>
+  </div>
+  <div class="zonas-grid">
+    <div class="zona-item"><div class="zona-dot"></div>Torrelavega</div>
+    <div class="zona-item"><div class="zona-dot"></div>Santander</div>
+    <div class="zona-item"><div class="zona-dot"></div>Camargo</div>
+    <div class="zona-item"><div class="zona-dot"></div>Castro Urdiales</div>
+    <div class="zona-item"><div class="zona-dot"></div>Laredo</div>
+    <div class="zona-item"><div class="zona-dot"></div>Santoña</div>
+    <div class="zona-item"><div class="zona-dot"></div>El Astillero</div>
+    <div class="zona-item"><div class="zona-dot"></div>Pielagos</div>
+    <div class="zona-item"><div class="zona-dot"></div>Miengo</div>
+    <div class="zona-item"><div class="zona-dot"></div>Polanco</div>
+    <div class="zona-item"><div class="zona-dot"></div>Suances</div>
+    <div class="zona-item"><div class="zona-dot"></div>Comillas</div>
+    <div class="zona-item"><div class="zona-dot"></div>San Vicente</div>
+    <div class="zona-item"><div class="zona-dot"></div>Reinosa</div>
+    <div class="zona-item"><div class="zona-dot"></div>Los Corrales</div>
+    <div class="zona-item"><div class="zona-dot"></div>Cabezón de la Sal</div>
+    <div class="zona-item"><div class="zona-dot"></div>Cartes</div>
+    <div class="zona-item"><div class="zona-dot"></div>Reocín</div>
+    <div class="zona-item"><div class="zona-dot"></div>Santa Cruz</div>
+    <div class="zona-item"><div class="zona-dot"></div>Y alrededores…</div>
+  </div>
+  <p class="zonas-note">¿No ves tu municipio? Llámanos al <a href="tel:+34600000000" style="color:var(--red-light); font-weight:700;">600 000 000</a> y lo confirmamos al momento.</p>
+</section>
+
+<!-- ══ TESTIMONIOS ════════════════════════════════════ -->
+<section id="testimonios">
+  <div class="text-center">
+    <span class="section-label">Opiniones reales</span>
+    <h2>Lo que dicen nuestros <em>clientes</em></h2>
+    <p class="section-subtitle">Más de 500 familias y negocios en Cantabria confían en nosotros. Aquí algunas de sus experiencias.</p>
+  </div>
+  <div class="testimonios-grid">
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>Tuve una fuga de agua un domingo por la noche. Miguel llegó en menos de 45 minutos y lo dejó todo perfecto. Trabajo muy limpio y el precio fue justo. Sin duda lo recomiendo a todo el mundo.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">MG</div>
+        <div>
+          <div class="author-name">María García</div>
+          <div class="author-loc">Torrelavega</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>Instaló la calefacción completa de nuestra casa nueva. Trabajo impecable, muy ordenado y con mucha atención al detalle. Quedó todo perfecto y el precio fue el del presupuesto, sin sorpresas.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">JL</div>
+        <div>
+          <div class="author-name">José Luis Fernández</div>
+          <div class="author-loc">Santander</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>La caldera se averió en enero, en pleno invierno. Me atendió ese mismo día y la reparó en dos horas. Muy profesional, explica todo lo que hace y deja el sitio más limpio de lo que lo encontró.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">CP</div>
+        <div>
+          <div class="author-name">Carmen Pérez</div>
+          <div class="author-loc">Camargo</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>Llevaba meses con una humedad en el baño que nadie conseguía localizar. Miguel encontró la fuga oculta en una hora y la reparó haciendo una obra mínima. Ahora todo seco. Un crack total.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">AR</div>
+        <div>
+          <div class="author-name">Antonio Ruiz</div>
+          <div class="author-loc">Los Corrales de Buelna</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>Reforma completa de dos baños. Puntualidad, limpieza y resultado final de diez. Tiene mucho ojo para los detalles y no para hasta que queda perfecto. Ya le hemos encargado la cocina.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">LM</div>
+        <div>
+          <div class="author-name">Laura Martínez</div>
+          <div class="author-loc">Suances</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonio-card">
+      <div class="stars-row">★★★★★</div>
+      <p>Instaló el aire acondicionado de nuestro local comercial. Rápido, limpio y sin molestar a los clientes. Precio muy competitivo y garantía incluida. Sin duda repetiremos con él.</p>
+      <div class="testimonio-author">
+        <div class="author-avatar">RV</div>
+        <div>
+          <div class="author-name">Roberto Vega</div>
+          <div class="author-loc">Torrelavega</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ URGENCIA BANNER 2 ══════════════════════════════ -->
+<div class="urgencia-banner">
+  <h3>¿No puede esperar? Llama ahora.</h3>
+  <p>Avería de agua, calefacción o climatización. Estamos a una llamada de distancia, las 24 horas.</p>
+  <a href="tel:+34600000000" class="btn-call" style="animation:none; display:inline-flex; align-items:center; gap:10px; color:white; text-decoration:none; margin-bottom:12px;">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+    600 000 000 – URGENCIAS 24H
+  </a>
+</div>
+
+<!-- ══ CONTACTO ═══════════════════════════════════════ -->
+<section id="contacto">
+  <div class="text-center">
+    <span class="section-label">Contacto y presupuesto</span>
+    <h2>¿Tienes un trabajo en mente?<br/><em>Hablemos</em></h2>
+    <p class="section-subtitle">Solicita un presupuesto sin compromiso. Respondemos en menos de 24 horas. Para urgencias, llama directamente.</p>
+  </div>
+  <div class="contacto-grid">
+
+    <div class="contacto-info">
+      <h3>Contacta directamente</h3>
+
+      <div class="info-item">
+        <div class="info-icon">
+          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        </div>
+        <div>
+          <strong>Teléfono y urgencias 24h</strong>
+          <a href="tel:+34600000000">600 000 000</a>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div>
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/34600000000">Escríbenos por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+        </div>
+        <div>
+          <strong>Localización</strong>
+          <p>Torrelavega, Cantabria</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">
+          <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z"/></svg>
+        </div>
+        <div>
+          <strong>Horario</strong>
+          <p>Urgencias: 24h · 365 días<br/>Presupuestos: Lun-Sáb 8:00–20:00</p>
+        </div>
+      </div>
+
+      <div class="cta-cards">
+        <a href="tel:+34600000000" class="cta-card cta-card-call">
+          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          <div>
+            LLAMAR AHORA
+            <span>600 000 000 · Urgencias 24h</span>
+          </div>
+        </a>
+        <a href="https://wa.me/34600000000" class="cta-card cta-card-wa">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <div>
+            WHATSAPP
+            <span>Escríbenos cuando quieras</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="presupuesto-form">
+      <h3>Solicitar presupuesto gratuito</h3>
+      <form id="presupuestoForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="localidad">Localidad *</label>
+            <input type="text" id="localidad" name="localidad" placeholder="Tu municipio" required />
+          </div>
+          <div class="form-group full">
+            <label for="servicio">Tipo de servicio</label>
+            <select id="servicio" name="servicio">
+              <option value="">Selecciona un servicio…</option>
+              <option value="urgencia">Urgencia (avería ahora mismo)</option>
+              <option value="fontaneria">Fontanería general</option>
+              <option value="calefaccion">Calefacción</option>
+              <option value="climatizacion">Climatización / Aire acondicionado</option>
+              <option value="instalacion">Instalación nueva / Reforma</option>
+              <option value="reparacion">Reparación / Fuga / Humedad</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="mensaje">Describe el problema o trabajo *</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué necesitas con el mayor detalle posible…" required></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit">Enviar solicitud de presupuesto →</button>
+        <p class="form-note">Respondemos en menos de 24h. Para urgencias, llama al 600 000 000.</p>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="check-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="#4caf50"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+        </div>
+        <h4>¡Solicitud enviada con éxito!</h4>
+        <p>Hemos recibido tu mensaje. Te contactaremos en menos de 24 horas.<br/>Para urgencias inmediatas llama al <a href="tel:+34600000000" style="color:var(--red); font-weight:700;">600 000 000</a>.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="white" width="26" height="26"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+        </div>
+        <div class="logo-text">
+          <strong>Fontanería Miguel</strong>
+          <span style="color:var(--red-light);">Torrelavega · Cantabria</span>
+        </div>
+      </a>
+      <p>Más de 15 años ofreciendo el mejor servicio de fontanería, calefacción y climatización en Cantabria. Profesionalidad, limpieza y garantía en cada trabajo.</p>
+      <a href="tel:+34600000000" class="footer-call-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        600 000 000 · 24h
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Servicios</h4>
+      <ul>
+        <li><a href="#servicios">Urgencias 24 Horas</a></li>
+        <li><a href="#servicios">Fontanería General</a></li>
+        <li><a href="#servicios">Calefacción</a></li>
+        <li><a href="#servicios">Climatización</a></li>
+        <li><a href="#servicios">Instalaciones Nuevas</a></li>
+        <li><a href="#servicios">Reparación de Fugas</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Zonas principales</h4>
+      <ul>
+        <li><a href="#zonas">Torrelavega</a></li>
+        <li><a href="#zonas">Santander</a></li>
+        <li><a href="#zonas">Camargo</a></li>
+        <li><a href="#zonas">Castro Urdiales</a></li>
+        <li><a href="#zonas">Los Corrales</a></li>
+        <li><a href="#zonas">Toda Cantabria</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 Fontanería Miguel · Torrelavega, Cantabria · Todos los derechos reservados</span>
+    <span>Urgencias 24h: <a href="tel:+34600000000">600 000 000</a></span>
+  </div>
+</footer>
+
+<!-- ══ FLOATING CTA BUTTONS ══════════════════════════ -->
+<div class="floating-cta">
+  <a href="https://wa.me/34600000000" class="float-btn float-wa" title="WhatsApp">
+    <div class="float-label">WhatsApp</div>
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <a href="tel:+34600000000" class="float-btn float-call" title="Llamar">
+    <div class="float-label">Llamar ahora</div>
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+</div>
+
+<script>
+  // Form submission handler
+  document.getElementById('presupuestoForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Intersection observer for subtle entrance animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .testimonio-card, .reason-item, .proceso-step').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
